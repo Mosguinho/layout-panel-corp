@@ -1,0 +1,5 @@
+# Raw original backups (not used in production)
+assets/images/raw/
+.vercel/
+.DS_Store
+Thumbs.db
